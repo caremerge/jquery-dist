@@ -70,6 +70,7 @@
     "start": "grunt watch",
     "test:browserless": "grunt && grunt test:slow",
     "test:browser": "grunt && grunt karma:main",
+    "test:unit": "node --test \"test/unit/*.js\"",
     "test": "grunt && grunt test:slow && grunt karma:main",
     "jenkins": "npm run test:browserless",
     "precommit": "grunt lint:newer qunit_fixture",
